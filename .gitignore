@@ -1,0 +1,9 @@
+.private/
+*.env
+!yonote.env.example
+__pycache__/
+*.py[cod]
+*.log
+Архив/
+.DS_Store
+Thumbs.db
